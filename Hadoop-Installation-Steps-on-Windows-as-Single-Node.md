@@ -1,13 +1,14 @@
 * Download hadoop-3.2.0.zip from apache hadoop site and extract into a new folder (recommended folder name: hadoop)
 * Replace `C:\hadoop\hadoop-3.2.0\bin` folder with binaries from [https://github.com/s911415/apache-hadoop-3.1.0-winutils](https://github.com/s911415/apache-hadoop-3.1.0-winutils)
 * Modify the `c:\hadoop\hadoop-3.2.0\etc\hadoop\core-site.xml` as below 
-`<configuration>`
-	`<property>`
-		`<name>fs.defaultFS</name>`
-		`<value>hdfs://localhost:9200</value>`
-	`</property>`
-`</configuration>`
-
+```  
+<configuration>
+	<property>
+		<name>fs.defaultFS</name>
+		<value>hdfs://localhost:9200</value>
+	</property>
+</configuration>
+```   
 * Modify the `c:\hadoop\hadoop-3.2.0\etc\hadoop\mapred-site.xml` as below
 ```   
 <configuration>
