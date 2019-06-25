@@ -60,5 +60,5 @@ set YARN_CONF_DIR=%HADOOP_CONF_DIR%
 set PATH=%PATH%;%HADOOP_PREFIX%\bin
 ```
 * Start HDFS using command `C:\hadoop\hadoop-3.2.0\sbin>start-dfs.cmd`
-    * To format the file system, use command `C:\hadoop\hadoop-3.2.0\bin>hdfs.cmd namenode -format
+    * To format the file system, use command `C:\hadoop\hadoop-3.2.0\bin>hdfs.cmd namenode -format`
 
