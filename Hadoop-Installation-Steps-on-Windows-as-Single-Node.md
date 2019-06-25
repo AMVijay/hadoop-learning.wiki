@@ -64,3 +64,5 @@ set PATH=%PATH%;%HADOOP_PREFIX%\bin
 
 * Copied the jar file `hadoop-yarn-server-timelineservice-3.2.0.jar` from `C:\hadoop\hadoop-3.2.0\share\hadoop\yarn\timelineservice\hadoop-yarn-server-timelineservice-3.2.0.jar` to the path `C:\hadoop\hadoop-3.2.0\share\hadoop\yarn\`
 
+* Start YARN using command `C:\hadoop\hadoop-3.2.0\sbin>start-yarn.cmd`
+
