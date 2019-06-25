@@ -62,3 +62,5 @@ set PATH=%PATH%;%HADOOP_PREFIX%\bin
 * Start HDFS using command `C:\hadoop\hadoop-3.2.0\sbin>start-dfs.cmd`
     * To format the file system, use command `C:\hadoop\hadoop-3.2.0\bin>hdfs.cmd namenode -format`
 
+* Copied the jar file `hadoop-yarn-server-timelineservice-3.2.0.jar` from `C:\hadoop\hadoop-3.2.0\share\hadoop\yarn\timelineservice\hadoop-yarn-server-timelineservice-3.2.0.jar` to the path `C:\hadoop\hadoop-3.2.0\share\hadoop\yarn\`
+
